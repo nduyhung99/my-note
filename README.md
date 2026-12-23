@@ -4,7 +4,7 @@
 
 ## Chạy trên Android
 
-Dùng Flutter 3.50.4 với Dart 3.14.4, JDK và Android SDK. Kết nối điện thoại đã bật gỡ lỗi USB, rồi chạy:
+Dùng Flutter 3.50.4 với Dart 3.14.4, JDK 21 và Android SDK. Kết nối điện thoại đã bật gỡ lỗi USB, rồi chạy:
 
 ```sh
 flutter pub get
