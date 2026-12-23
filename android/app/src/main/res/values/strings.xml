@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My Note</string>
+    <string name="widget_description">Xem một ghi chú ngay trên màn hình chính.</string>
+    <string name="widget_empty_title">Chọn một ghi chú</string>
+    <string name="widget_empty_body">Mở My Note để thiết lập.</string>
+</resources>
